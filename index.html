@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pavsalon home service</title>
+<link rel="icon" href="img/ikon.png">
+<meta name="claude:search" content="Website salon home service pavsalon: daftar layanan dan harga hair, kuku, waxing, dan wajah. Pengunjung memilih layanan, melihat total kunjungan dengan transport, lalu menyalin pesan booking. Tampilan spa putih dengan panel cokelat muda, tombol hijau daun, foto asli, parallax, dan kartu melayang. Landing page spa center, price list, salon panggilan.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#3b332e;--soft:#6b615a;--tan:#bfa58c;--tand:#85684c;--green:#4b6323;--greend:#3a4e1a;--line:#e6dcd2;--field:#f8f4f0;--shadow:0 20px 44px -18px rgba(90,66,44,.45),0 3px 10px rgba(90,66,44,.08)}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:112px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Montserrat,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.15;text-wrap:balance}h1{font-size:clamp(38px,5vw,60px);font-weight:700;text-transform:uppercase}h2{font-size:clamp(28px,3.2vw,40px);font-weight:400;text-align:center}h3{font-size:18px;font-weight:700}
+p{margin:0}a{color:inherit}button,input,select{font:inherit;color:inherit}:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+.band{padding:clamp(44px,5.5vw,76px) max(5vw,16px)}.in{max-width:1140px;margin:auto;position:relative}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 32px;border:0;border-radius:99px;background:var(--green);color:#fff;font-weight:500;text-decoration:none;cursor:pointer;transition:background .2s}.btn:hover{background:var(--greend)}
+nav{position:fixed;z-index:20;inset:0 0 auto;background:#fff;padding:0 max(5vw,16px);border-bottom:1px solid transparent}nav.on{border-color:var(--line)}
+nav .in{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:100px}nav b{display:flex;gap:10px;align-items:center;font-size:21px;font-weight:500}nav b img{display:block;width:88px;height:auto}footer b img{display:block;width:150px;height:auto}@media(max-width:860px){nav .in{height:82px!important}nav b img{width:72px}}nav div div{display:flex;gap:10px}nav a{padding:12px 14px;text-decoration:none;font-weight:500;font-size:15px}nav a:not(.btn):hover{color:var(--green)}nav .btn{justify-self:end;min-height:44px;padding:9px 24px}
+.hero{position:relative;height:min(760px,92vh);min-height:640px;overflow:clip;background:#e6eff2}
+.lay{position:absolute;will-change:transform;pointer-events:none}.art{inset:0 -2% -4%}.art img{display:block;width:100%;height:100%;object-fit:cover;object-position:60% 54%}
+.veil{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(255,255,255,.93) 22%,rgba(255,255,255,.6) 44%,rgba(255,255,255,0) 62%)}
+.say{position:relative;z-index:3;max-width:1140px;margin:auto;padding-top:clamp(140px,22vh,185px)}.say div{width:min(500px,50vw)}.say p{font-size:17px;margin:18px 0 28px;max-width:40ch}.hw{position:absolute;inset:0;padding:0 max(5vw,16px)}
+.fc{position:absolute;z-index:4;will-change:transform}.fc a{display:block;background:#fff;border-radius:16px;padding:12px 20px;box-shadow:var(--shadow);text-decoration:none;font-size:15px;line-height:1.4;animation:bob 6s ease-in-out infinite}.fc strong{display:block;font-size:21px;font-weight:600;color:var(--green)}
+.f1{right:max(4vw,calc(50% - 560px));top:19%}.f2{right:max(30vw,calc(50% - 190px));bottom:26%}.f2 a{animation-delay:-3s;animation-duration:7.5s}@keyframes bob{50%{transform:translateY(-12px)}}
+.whyw{padding:0 max(5vw,16px);margin-top:-92px;position:relative;z-index:5}.why{background:var(--tan);border-radius:20px;padding:34px clamp(20px,4vw,48px) 38px;color:#2e241c;box-shadow:var(--shadow)}.why h2{font-weight:500}
+.why ol{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px 36px;text-align:center}.why i{display:block;font:700 46px/1.1 Montserrat,sans-serif;color:var(--tan);-webkit-text-stroke:3px #fff;paint-order:stroke fill}.why h3{margin:6px 0 4px}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin:40px 0 38px}.svc a{text-decoration:none;text-align:center}.svc img{display:block;width:100%;height:auto;border-radius:16px;box-shadow:0 0 0 transparent;transition:translate .3s,box-shadow .3s}.svc a:hover img{translate:0 -8px;box-shadow:var(--shadow)}.svc h3{margin:18px 0 4px}.svc p{color:var(--soft);font-size:15px}
+.mid{text-align:center}.sub{text-align:center;color:var(--soft);margin-top:12px}
+.pk{display:grid;grid-template-columns:repeat(20,1fr);grid-template-rows:90px 170px 90px;margin-top:40px}.pk figure{margin:0;overflow:clip;position:relative}.pk img{display:block;width:100%;height:118%;margin-top:-5%;object-fit:cover;will-change:transform}
+.p1{grid-area:1/1/3/13;border-radius:0 130px 0 0}.p2{grid-area:2/9/4/21;border-radius:0 0 0 130px;z-index:1;border:solid #fff;border-width:8px 0 0 8px}
+.t1{grid-area:3/1/4/9;padding-top:16px}.t2{grid-area:1/14/2/21;text-align:right;align-self:end;padding-bottom:14px}.pk b{font-size:clamp(22px,2.6vw,32px);font-weight:400;display:block;line-height:1.2;color:var(--green)}.pk span{display:block;color:var(--soft);font-size:15px}.pk strong{color:var(--ink)}
+
+.ukur{position:relative;margin:40px 0 44px;--w:46%;max-width:1040px;margin-inline:auto}.ukur img{display:block;border-radius:18px;width:var(--w);height:auto;}
+.ukur div{position:absolute;left:0;right:0;padding-left:calc(var(--w) + 32px);display:flex;flex-direction:column;justify-content:center;line-height:1.4}.ukur div::before{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:linear-gradient(90deg,var(--green) calc(var(--w)*var(--a)),#fff 0 calc(var(--w)*var(--b)),var(--green) 0);-webkit-mask:repeating-linear-gradient(90deg,#000 0 7px,transparent 7px 12px);mask:repeating-linear-gradient(90deg,#000 0 7px,transparent 7px 12px)}
+.ukur strong{font:600 26px Montserrat,sans-serif;color:var(--green)}.ukur span{font-size:17px}.ukur small{font-size:15px;color:var(--soft)}
+@media(max-width:640px){.ukur{--w:56%}.ukur div{padding-left:calc(var(--w) + 12px)}.ukur strong{font-size:19px}.ukur span{font-size:12.5px;line-height:1.25;letter-spacing:-.01em}.ukur small{display:none}}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:24px 20px}.c{background:#fff;border-radius:18px;padding:20px;box-shadow:var(--shadow);transition:translate .3s}.c:hover{translate:0 -8px}.cards .c{display:flex;flex-direction:column;justify-content:space-between;gap:14px}
+
+.op{display:flex;justify-content:space-between;align-items:center;gap:8px;width:100%;min-height:44px;padding:8px 13px;margin-top:6px;border:0;border-radius:12px;background:var(--field);cursor:pointer;text-align:left;font-size:15px}.op b{white-space:nowrap;font-weight:600;font-variant-numeric:tabular-nums}.op:hover{background:var(--line)}.op[aria-pressed=true]{background:var(--green);color:#fff}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:start;margin-top:52px}.trio .c{padding:24px}.trio h3{font-size:21px;margin-bottom:12px}
+.bk{background:var(--field)}.book{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(28px,5vw,64px);align-items:start}.book h2{text-align:left}.d{color:var(--soft);margin-top:14px}
+.km{margin-top:26px}.km div{display:flex;justify-content:space-between;gap:12px;padding:13px 0;border-top:1px solid #dccdbe}.km b{font-weight:600}
+.sum{background:#fff;border-radius:24px;padding:clamp(20px,3vw,34px);box-shadow:var(--shadow)}.sum h3{font-size:21px}
+#list{list-style:none;margin:14px 0;padding:0}#list li{display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--line);min-height:48px}#list span{flex:1}#list b{font-weight:600}#list button{width:44px;height:44px;border:0;background:none;font-size:22px;cursor:pointer;color:var(--soft)}
+.fields{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:16px 0}label{font-weight:600;font-size:14px}input,select{display:block;width:100%;height:48px;margin-top:4px;padding:0 14px;border:1px solid var(--line);border-radius:12px;background:var(--field);font-size:16px;font-weight:400}
+.tot{display:flex;justify-content:space-between;align-items:baseline;gap:12px}.tot b{flex:none;font-size:clamp(25px,3vw,32px);font-weight:600;color:var(--green)}#note{color:var(--soft);margin-bottom:14px;min-height:26px;font-size:15px}.sum .btn{width:100%}#msg{white-space:pre-wrap;background:var(--field);border-radius:12px;padding:14px;margin:14px 0 0;user-select:all;overflow-wrap:anywhere}
+footer{background:var(--tan);color:#2e241c;padding:34px max(5vw,16px) 100px}footer .in{display:grid;grid-template-columns:1fr auto 1fr;gap:16px;align-items:center}footer .btn{justify-self:start;background:none;border:2px solid #2e241c;color:#2e241c}footer .btn:hover{background:#2e241c;color:#fff}footer b{font-size:26px;font-weight:500}footer .up{justify-self:end}footer p{grid-column:1/-1;text-align:center;font-size:14px}
+#bar{position:fixed;z-index:19;bottom:16px;left:50%;transform:translateX(-50%);display:flex;gap:16px;align-items:center;background:#fff;border-radius:99px;padding:7px 7px 7px 24px;box-shadow:var(--shadow);white-space:nowrap;font-weight:600}#bar .btn{min-height:44px;padding:9px 24px}#bar[hidden]{display:none}
+@media(max-width:1080px){.cards,.svc{grid-template-columns:1fr 1fr}}
+@media(max-width:860px){nav div div{display:none}nav .in{grid-template-columns:1fr auto}
+.hero{height:800px;background:#fff}.say{padding-top:104px}.say div{width:auto;max-width:480px}.art{inset:auto -20px 0;height:62%}.veil{background:linear-gradient(#fff 40%,rgba(255,255,255,0) 58%)}
+.f1{top:auto;bottom:40%;right:16px}.f2{right:auto;left:16px;bottom:17%}.why ol,.trio,.book{grid-template-columns:minmax(0,1fr)}.book h2{text-align:left}}
+@media(max-width:560px){.cards{grid-template-columns:minmax(0,1fr)}.cards .c{gap:6px}.svc{gap:22px 14px}
+.pk{display:flex;flex-direction:column}.pk figure{height:210px;border-width:0}.p1{border-radius:0 90px 0 0}.p2{border-radius:0 0 0 90px;order:3}.t1{padding:12px 0 28px}.t2{order:4;text-align:left;align-self:start;padding:12px 0 0}
+footer .in{grid-template-columns:1fr auto}footer b{order:-1;grid-column:1/-1}footer p{text-align:left}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fc a{animation:none}.c,.svc img{transition:none}}
+/* katalog 2 kolom */
+.cards,.trio{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:stretch}.trio{margin-top:24px}
+.cards .c,.trio .c{padding:28px;border-radius:20px;gap:20px}.c:hover{translate:0 -4px}
+.cards header h3{font-size:23px;margin:0 0 4px}.cards header p{margin:0;font-size:15px;color:var(--soft)}
+.tiga{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.tiga .op{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:6px;margin:0;padding:16px 6px 14px;min-height:124px;text-align:center;background:var(--field);border:1px solid #ebe3da;border-radius:14px}
+.tiga .op span{display:flex;flex-direction:column;align-items:center;gap:8px;font-size:15px}.tiga .op b{font-size:17px;white-space:nowrap}
+.tiga svg{height:34px;fill:none;stroke:var(--green);stroke-width:1.700;stroke-linecap:round}.tiga .op[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}.tiga .op[aria-pressed=true] svg{stroke:#fff}
+.trio .c:first-child{grid-row:span 2}.trio h3{font-size:23px}
+@media(max-width:760px){.cards,.trio{grid-template-columns:minmax(0,1fr);gap:16px}.trio{margin-top:16px}.cards .c,.trio .c{padding:20px 16px;gap:14px}.tiga{gap:8px}.tiga .op{min-height:112px;padding:12px 2px}.tiga .op b{font-size:14px}.trio .c:first-child{grid-row:auto}}
+</style>
+</head>
+<body>
+<nav id="nav" aria-label="Utama"><div class="in"><b><img src="img/logo.png" alt="PAV Beauty salon, hair styling dan hair treatment" width="400" height="397"></b><div><a href="#layanan">Layanan</a><a href="#paket">Paket</a><a href="#harga">Harga</a></div><a class="btn" href="#booking">Booking</a></div></nav>
+<header class="hero" id="top"><div class="lay art" data-y=".2" data-x="-18"><img src="img/hero.jpg" alt="Handuk putih, lilin menyala, dan daun hijau"></div><div class="veil"></div>
+<div class="hw"><div class="say"><div><h1>Salon datang ke rumah</h1><p>Rambut, kuku, waxing, dan wajah dirawat di rumah Anda. Pilih layanannya dan lihat totalnya sebelum booking.</p><a class="btn" href="#booking">Booking kunjungan</a></div></div></div>
+<div class="fc f1" data-y="-.28" data-x="46"><a href="#wajah">Facial + totok wajah<strong>Rp175.000</strong></a></div><div class="fc f2" data-y="-.16" data-x="32"><a href="#harga">Smoothing mulai<strong>Rp400.000</strong></a></div></header>
+<main>
+<div class="whyw"><div class="in why"><h2>Kenapa pavsalon?</h2><ol><li><i>1</i><h3>Datang ke rumah</h3>Semua perawatan dikerjakan di rumah Anda.</li><li><i>2</i><h3>Merek yang dikenal</h3>Smoothing dengan Matrix, L'Oréal, atau Keune.</li><li><i>3</i><h3>Total jelas di awal</h3>Harga dan transport dihitung sebelum booking.</li></ol></div></div>
+<section class="band" id="layanan"><div class="in"><h2>Layanan home service</h2><div class="svc"><a href="#harga"><img src="img/rambut.jpg" alt="Rambut panjang lurus sedang disisir" width="640" height="640"><h3>Hair</h3><p>Smoothing, keratin, hair spa, creambath, hair mask</p></a><a href="#kuku"><img src="img/kuku.jpg" alt="Tangan dengan kuku terawat" width="640" height="640"><h3>Kuku</h3><p>Manicure, pedicure, polish, kutek gel</p></a><a href="#wax"><img src="img/wax.jpg" alt="Strip ditempelkan pada kaki" width="640" height="640"><h3>Waxing</h3><p>Ketiak, tangan, kaki</p></a><a href="#wajah"><img src="img/wajah.jpg" alt="Klien memakai masker wajah" width="640" height="640"><h3>Wajah</h3><p>Facial dan totok wajah</p></a></div><p class="mid"><a class="btn" href="#harga">Semua harga</a></p></div></section>
+<section class="band" id="paket" style="padding-top:20px"><div class="in"><h2>Paket hemat</h2><div class="pk"><figure class="p1"><img data-s="-.07" src="img/paket1.jpg" alt="Masker wajah dioleskan dengan kuas"></figure><div class="t1"><b>Rp175.000</b><span><strong>Facial + totok wajah</strong></span><span>Hemat Rp30.000 dari harga satuan</span></div><div class="t2"><b>Rp200.000</b><span><strong>Manicure + pedicure</strong>, hemat Rp20.000</span></div><figure class="p2"><img data-s="-.07" src="img/paket2.jpg" alt="Kaki direndam air dengan bunga tropis"></figure></div></div></section>
+<section class="band" id="harga"><div class="in"><h2>Harga hair sesuai panjang rambut</h2><p class="sub">Ketuk harga untuk memasukkannya ke kunjungan Anda.</p><figure class="ukur"><img src="img/foto.jpg" alt="Rambut cokelat panjang lurus dari belakang, dibagi garis di bahu, tali bra, dan pinggang" width="736" height="1098"><div style="top:0.00%;height:43.72%;--a:0;--b:1"><strong>Short</strong><span>Di atas bahu</span><small>Smoothing mulai Rp400.000</small></div><div style="top:43.72%;height:18.67%;--a:0;--b:1"><strong>Medium</strong><span>Bahu sampai tali bra</span><small>Smoothing mulai Rp525.000</small></div><div style="top:62.39%;height:31.60%;--a:0;--b:1"><strong>Long</strong><span>Tali bra sampai pinggang</span><small>Smoothing mulai Rp675.000</small></div></figure><div class="cards" id="cards"></div><div class="trio" id="trio"></div></div></section>
+<section class="band bk" id="booking"><div class="in book"><div><h2>Atur kunjungan Anda</h2><p class="d">Isi data, salin pesannya, lalu kirim ke pavsalon untuk konfirmasi area dan jadwal.</p><div class="km"><div><span>Transport sampai 5 km</span><b>Gratis</b></div><div><span>Transport 5–10 km</span><b>Rp25.000</b></div><div><span>Transport 10–15 km</span><b>Rp35.000</b></div><div><span>Minimal order per kunjungan</span><b>Rp150.000</b></div></div></div><form class="sum" id="form"><h3>Kunjungan Anda</h3><ul id="list"></ul>
+<div class="fields"><label>Nama<input id="nama" autocomplete="name"></label><label>Jarak ke rumah<select id="km"><option value="0">Sampai 5 km</option><option value="25000">5–10 km</option><option value="35000">10–15 km</option></select></label><label>Tanggal<input id="tgl" type="date"></label><label>Jam<input id="jam" type="time"></label><label style="grid-column:1/-1">Alamat<input id="alamat" autocomplete="street-address"></label></div>
+<div class="tot"><span>Total dengan transport</span><b id="total"></b></div><p id="note" aria-live="polite"></p>
+<button class="btn" id="copy">Salin pesan booking</button><p id="msg" hidden></p></form></div></section>
+</main>
+<footer><div class="in"><a class="btn" href="#booking">Booking</a><b><img src="img/logo.png" alt="PAV Beauty salon, hair styling dan hair treatment" width="400" height="397"></b><a class="up" href="#top">Kembali ke atas</a><p>Salon home service. Daftar harga per 28 Desember 2026. Foto ilustrasi dari Unsplash.</p></div></footer>
+<div id="bar" hidden><span id="bart"></span><a class="btn" href="#booking">Lihat</a></div>
+<script>
+{
+const $=i=>document.getElementById(i),rp=n=>'Rp'+String(n).replace(/\B(?=(\d{3})+$)/g,'.');
+const L=['Short','Medium','Long'];
+const hair=[['Smoothing Matrix',400,525,675],["Smoothing L'Oréal",550,750,950],['Smoothing Keune',600,800,1000],['Keratin treatment',400,550,700],["Hair spa L'Oréal",150,170,190],['Hair spa Keune',170,190,210],['Creambath tradisional',110,125,140],['Hair mask',140,160,180]];
+const trio=[['Kuku',[['Manicure, tanpa kutek',100],['Pedicure, tanpa kutek',120],['Paket manicure + pedicure',200],['Polish tangan',50],['Polish kaki',50],['Kutek gel tangan',175],['Kutek gel kaki',200],['Hapus kutek gel tangan',75],['Hapus kutek gel kaki',75]]],
+['Waxing',[['Ketiak',100],['Setengah tangan',130],['Tangan penuh',180],['Setengah kaki',170],['Kaki penuh',230]]],
+['Wajah',[['Facial',130],['Totok wajah',75],['Paket facial + totok wajah',175]]]];
+const items={},op=(id,label,name,p)=>(items[id]={name,p:p*1000},`<button type="button" class="op" data-id="${id}" aria-pressed="false"><span>${label}</span><b>${rp(p*1000)}</b></button>`);
+const ket=['Meluruskan rambut dengan produk Matrix',"Meluruskan rambut dengan produk L'Oréal",'Meluruskan rambut dengan produk Keune','Perawatan keratin untuk rambut',"Hair spa dengan produk L'Oréal",'Hair spa dengan produk Keune','Creambath cara tradisional','Masker untuk rambut'];
+const ik=j=>`<svg viewBox="0 0 24 34" aria-hidden="true"><path d="M5 ${[17,24,32][j]}V11a7 7 0 0 1 14 0v${[6,13,21][j]}M9.700 ${[17,24,32][j]}V9M14.300 ${[17,24,32][j]}V9"/></svg>`;
+$('cards').innerHTML=hair.map((h,i)=>`<article class="c leaf"><header><h3>${h[0]}</h3><p>${ket[i]}</p></header><div class="tiga">${L.map((l,j)=>op(`h${i}-${j}`,ik(j)+l,`${h[0]} (${l.toLowerCase()})`,h[j+1])).join('')}</div></article>`).join('');
+$('trio').innerHTML=trio.map((g,i)=>`<article class="c leaf" id="${["kuku","wax","wajah"][i]}"><h3>${g[0]}</h3>${g[1].map((s,j)=>op(`t${i}-${j}`,s[0],(i==1?'Waxing ':'')+(i==1?s[0].toLowerCase():s[0]),s[1])).join('')}</article>`).join('');
+
+const nv=()=>$('nav').classList.toggle('on',scrollY>60);addEventListener('scroll',nv,{passive:true});nv();
+let sel=new Set(),seen=false;
+const calc=()=>{const l=[...sel],s=l.reduce((a,i)=>a+items[i].p,0),t=+$('km').value;return{l,s,t,all:s?s+t:0}};
+const draw=()=>{const{l,s,all}=calc();
+document.querySelectorAll('.op').forEach(b=>b.setAttribute('aria-pressed',sel.has(b.dataset.id)));
+$('list').innerHTML=l.length?l.map(i=>`<li><span>${items[i].name}</span><b>${rp(items[i].p)}</b><button type="button" data-rm="${i}" aria-label="Hapus ${items[i].name}">×</button></li>`).join(''):'<li><span>Belum ada layanan. Ketuk harga di daftar atas untuk menambah.</span></li>';
+$('total').textContent=rp(all);
+const kurang=150000-s;$('note').textContent=s&&kurang>0?`Tambah layanan ${rp(kurang)} lagi untuk mencapai minimal order.`:'';
+$('bar').hidden=!l.length||seen;$('bart').textContent=`${l.length} layanan, ${rp(all)}`;$('msg').hidden=true};
+document.addEventListener('click',e=>{const b=e.target.closest('.op'),r=e.target.closest('[data-rm]');
+if(b){const i=b.dataset.id;if(sel.has(i))sel.delete(i);else{if(i[0]=='h')for(const k of [...sel])if(k.split('-')[0]==i.split('-')[0])sel.delete(k);sel.add(i)}draw()}
+if(r){sel.delete(r.dataset.rm);draw()}});
+$('km').onchange=draw;
+const io=new IntersectionObserver(([e])=>{seen=e.isIntersecting;$('bar').hidden=!sel.size||seen});io.observe($('form'));
+$('form').onsubmit=async e=>{e.preventDefault();const{l,s,t,all}=calc();
+if(!l.length){$('note').textContent='Pilih minimal satu layanan dulu.';return}
+if(s<150000)return;
+const d=$('tgl').value.split('-').reverse().join('/');
+const m=['Halo pavsalon, saya mau booking home service.','',...l.map(i=>`- ${items[i].name}: ${rp(items[i].p)}`),`- Transport (${$('km').selectedOptions[0].text}): ${t?rp(t):'gratis'}`,`Total: ${rp(all)}`,'',...[['Nama',$('nama').value],['Tanggal',d],['Jam',$('jam').value],['Alamat',$('alamat').value]].filter(x=>x[1]).map(x=>x.join(': '))].join('\n').trim();
+$('msg').textContent=m;$('msg').hidden=false;
+try{await navigator.clipboard.writeText(m);$('note').textContent='Pesan tersalin. Tempel di chat pavsalon.'}catch{$('note').textContent='Pesan siap. Salin teks di bawah ini.'}};
+
+const F=['nama','km','tgl','jam','alamat'],start=d=>{if(d.sel)sel=new Set(d.sel.filter(i=>items[i]));F.forEach(f=>{if(d[f])$(f).value=d[f]});draw()};
+window.claude?.hot?.snapshot(()=>({sel:[...sel],...Object.fromEntries(F.map(f=>[f,$(f).value]))}));
+draw();if(window.claude?.hot?.ready)window.claude.hot.ready(start);else start(window.claude?.hot?.data??{});
+
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
+const P=[...document.querySelectorAll('[data-y],[data-s]')];let mx=0,q=0;
+const move=()=>{q=0;const y=scrollY,h=innerHeight;for(const e of P){if(e.dataset.y){if(y<1000){const k=e.matches('.fc')&&innerWidth<861?.3:1;e.style.transform=`translate3d(${mx*e.dataset.x*k}px,${y*e.dataset.y*k}px,0)`}}
+else{const r=e.parentElement.getBoundingClientRect();if(r.top<h&&r.bottom>0)e.style.transform=`translate3d(0,${(r.top+r.height/2-h/2)*e.dataset.s}px,0)`}}};
+const ask=()=>{q=q||requestAnimationFrame(move)};
+addEventListener('scroll',ask,{passive:true});addEventListener('pointermove',e=>{if(e.pointerType=='mouse'){mx=e.clientX/innerWidth-.5;ask()}},{passive:true});move()}
+}
+</script>
+</body>
+</html>
